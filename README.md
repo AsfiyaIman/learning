@@ -1,6 +1,6 @@
 ### Learning
 
-LMS
+LMS's
 
 ### Installation
 
